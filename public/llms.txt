@@ -1,0 +1,84 @@
+# Chumbada Oficial — Catálogo de Anzóis & Jig Heads
+
+> Anzóis em várias medidas e modelos (incluindo a linha premium Quimipoint) e jig heads. Catálogo online da Chumbada Oficial, fabricante brasileira de equipamento de pesca. Venda direta da fábrica só para lojistas (atacado, com CNPJ).
+
+Esta é a versão **com preços**: os valores mostrados são de atacado, para lojistas, e podem mudar. O preço que vale é o da loja B2B no momento do pedido.
+
+Todos os catálogos da Chumbada: https://catalogosdeprecos.chumbada.com.br/ (resumo para IA: https://catalogosdeprecos.chumbada.com.br/llms.txt)
+
+## Produtos (50)
+
+O catálogo é uma aplicação em JavaScript; os links abaixo abrem cada produto direto. Cores, SKUs e variações de cada produto estão em https://catalogosdeprecos.chumbada.com.br/search-index.json (campo `k`).
+
+- [Anzol 50457 (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-50457): R$ 9,80
+- [Anzol 50656 (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-50656): R$ 9,10
+- [Anzol 53117 (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-53117): R$ 9,10
+- [Anzol A1 Kisu Premium QUIMIPOINT (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-a1-kisu-premium-quimipoint-pct-com-15): R$ 24,00
+- [Anzol A4 Kisu Premium Quimipoint (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-a4-kisu-premium-quimipoint-pct-com-15): R$ 24,00
+- [Anzol A5 Kisu Premium Quimipoint (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-a5-kisu-premium-quimipoint-pacote-com-15): R$ 24,00
+- [Anzol Aji Sendou Premium](https://precosdosanzois.chumbada.com.br/#/product/anzol-aji-sendou-premium-pct-com-15): R$ 24,00
+- [Anzol Akita Kitsune Premium (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-kitsune-premium-pct-com-15): R$ 27,55
+- [Anzol Akita Kitsune Premium QUIMIPOINT (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-akita-kitsune-premium-quimipoint): R$ 24,00
+- [Anzol Akita Sode Premium (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-sode-premium-pct-com-15): R$ 27,55
+- [Anzol Akitasune (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-akitasune): R$ 9,10
+- [Anzol Atleta Kisu Premium QUIMIPOINT](https://precosdosanzois.chumbada.com.br/#/product/anzol-kisu-libero-premium-quimipoint-pct-com-15-copia): R$ 24,00
+- [Anzol Chinu (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-chinu): R$ 9,10 – R$ 10,80
+- [Anzol First Kisu Premium (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-first-kisu-premium-quimipoint-pct-com-15): R$ 24,00
+- [Anzol Fune Karei Premium QUIMIPOINT](https://precosdosanzois.chumbada.com.br/#/product/anzol-fune-karei-premium-quimipoint-pct-com-15): R$ 24,00
+- [Anzol Iseama (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-iseama): R$ 9,10
+- [Anzol Izumezina (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-izumezina): R$ 8,40 – R$ 9,10
+- [Anzol Jig Head 60° Esférica](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-60-esferica): R$ 1,93 – R$ 6,86
+- [Anzol Jig Head 60° Facetada](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-60-facetada): R$ 2,20 – R$ 4,37
+- [Anzol Jig Head 90° Esférica](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-90-esferica): R$ 1,42 – R$ 7,55
+- [Anzol Jig Head 90° Facetada](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-90-facetada): R$ 1,83 – R$ 5,06
+- [Anzol Jig Head Offset 60º com Mola Sapatinho](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-offset-60-com-mola-sapatinho): R$ 2,66 – R$ 3,17
+- [Anzol Jig Head Offset Articulada Café EWG](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-offset-articulada-cafe-ewg): R$ 2,15 – R$ 5,32
+- [Anzol Jig Head Offset Articulada Football](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-offset-articulada-football): R$ 2,87 – R$ 5,84
+- [Anzol Jig Head Offset Articulado Bullet EWG](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-offset-articulado-bullet-ewg): R$ 2,15 – R$ 5,32
+- [Anzol Jig Head Offset Articulado Esférico EWG](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-offset-articulado-esferico-ewg): R$ 2,15 – R$ 5,32
+- [Anzol Jig Head Offset Bananinha](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-offset-bananinha): R$ 1,96 – R$ 4,87
+- [Anzol Jig Head Offset Esférico EWG](https://precosdosanzois.chumbada.com.br/#/product/anzol-jig-head-offset-esferico-ewg): R$ 1,70 – R$ 4,87
+- [Anzol Keiryu (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-keiryu): R$ 9,10
+- [Anzol Kisu Libero Premium QUIMIPOINT (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-kisu-libero-premium-quimipoint-pct-com-15): R$ 24,00
+- [Anzol Kitsune (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-kitsune): R$ 9,10
+- [Anzol Maruseigo (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-maruseigo): R$ 9,10 – R$ 10,50
+- [Anzol Maruseigo XC (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-maruseigo-xc): R$ 11,20
+- [Anzol Sode (Pct com 15)](https://precosdosanzois.chumbada.com.br/#/product/anzol-sode): R$ 8,40
+- [Anzol Yamame Premium QUIMIPOINT](https://precosdosanzois.chumbada.com.br/#/product/anzol-yamame-premium-quimipoint-pct-com-15-copia): R$ 24,00
+- [Jig Head AJI](https://precosdosanzois.chumbada.com.br/#/product/jighead-aji): R$ 3,89 – R$ 4,10
+- [Jig Head de Olho 60°](https://precosdosanzois.chumbada.com.br/#/product/jig-head-de-olho-60): R$ 4,50 – R$ 6,00
+- [Jig Head de Olho 90°](https://precosdosanzois.chumbada.com.br/#/product/jig-head-de-olho): R$ 4,50 – R$ 6,00
+- [Kit Anzol 60° com Mola - 10 unidades](https://precosdosanzois.chumbada.com.br/#/product/kit-anzol-60-com-mola-10-unidades): R$ 17,80
+- [Kit Anzol 90° - 10 unidades](https://precosdosanzois.chumbada.com.br/#/product/kit-anzol-90-10-unidades): R$ 13,25 – R$ 16,25
+- [Kit Anzol EWG - 10 unidades](https://precosdosanzois.chumbada.com.br/#/product/kit-anzol-ewg-10-unidades): R$ 13,25 – R$ 16,25
+- [Kit Anzol Keiryu Ring Premium](https://precosdosanzois.chumbada.com.br/#/product/kit-anzol-keiryu-ring-premium): R$ 29,90
+- [Kit Anzol Kibin Gold Premium](https://precosdosanzois.chumbada.com.br/#/product/kit-anzol-kibin-gold-premium): R$ 29,90
+- [Kit Anzol Maruseigo Premium Bent](https://precosdosanzois.chumbada.com.br/#/product/kit-anzol-kibin-gold-premium-copia): R$ 34,90
+- [Kit Anzol Shiro Kitsune Premium](https://precosdosanzois.chumbada.com.br/#/product/kit-anzol-shiro-kitsune-premium): R$ 29,90
+- [Kit Anzol Sode Gold Premium](https://precosdosanzois.chumbada.com.br/#/product/kit-anzol-sode-gold-premium): R$ 30,90
+- [Kit Jig Head Esférico Individual](https://precosdosanzois.chumbada.com.br/#/product/kit-jig-head-esferico-individual): R$ 5,90 – R$ 9,48
+- [Kit Jig Head Esférico Misto](https://precosdosanzois.chumbada.com.br/#/product/kit-jig-head-esferico-misto): R$ 12,22 – R$ 16,54
+- [Kit Jig Head Facetado Individual](https://precosdosanzois.chumbada.com.br/#/product/kit-jig-head-facetado-individual): R$ 5,90 – R$ 9,22
+- [Kit Jig Head Facetado Misto](https://precosdosanzois.chumbada.com.br/#/product/kit-jig-head-facetado-misto): R$ 12,22 – R$ 16,54
+
+## Como comprar
+
+- **Lojistas e distribuidores (atacado):** a venda direta da fábrica é só para empresas, pela loja B2B https://chumbadas.com.br.
+  1. Faça o cadastro da loja com CNPJ em https://chumbadas.com.br/account/register.
+  2. Depois que o cadastro é aprovado, os preços e o botão de compra aparecem na loja.
+  3. Pedido mínimo de R$ 900,00.
+  - Passo a passo: https://chumbadas.com.br/pages/processo-de-compras
+- **Pescador (consumidor final):** compre os produtos oficiais nos marketplaces:
+  - Mercado Livre: https://lista.mercadolivre.com.br/chumbada-oficial
+  - Shopee: https://shopee.com.br/search?keyword=chumbada%20oficial
+- Os catálogos são vitrines: não têm carrinho nem checkout.
+
+## Contato
+
+- WhatsApp comercial: +55 11 94190-0602 (https://wa.me/5511941900602)
+- E-mail: comercial@chumbada.com.br
+- Site institucional: https://chumbada.com.br
+- Instagram: https://www.instagram.com/chumbada_oficial/
+- YouTube: https://www.youtube.com/@CHUMBADAOFICIAL
+
+_Atualizado em 2026-12-09._
